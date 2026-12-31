@@ -1,8 +1,8 @@
 with bike as(
     select 
     ride_id,
-    started_at,
-    ended_at,
+    to_timestamp(started_at) as started_at,
+    to_timestamp(ended_at) as ended_at,
     start_station_name,
     start_station_id,
     end_station_name,
@@ -11,7 +11,7 @@ with bike as(
     start_lng,
     end_lat,
     end_lng,
-    member_casual
+    lower(trim(member_casual)) as member_casual
     from {{ source('my_source', 'bike_rides') }}
 )
 

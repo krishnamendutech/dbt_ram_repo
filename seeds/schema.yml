@@ -1,0 +1,9 @@
+seeds:
+  - name: month_seasons
+    columns:
+      - name: month_num
+      - name: season_of_year
+  - name: rider_types
+    columns:
+      - name: member_casual
+      - name: rider_label
