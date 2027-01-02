@@ -1,7 +1,7 @@
 with daily_weather as(
     select 
     date(time) as daily_weather,
-    trim(cityname as city,
+    trim(cityname) as city,
     nullif(trim(weather),'') as weather,
     temp,
     pressure,
